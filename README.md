@@ -5,7 +5,7 @@ Reference material and practice designs for reading and sketching system archite
 | Folder | What's in it |
 |---|---|
 | [`blueprint/`](blueprint/) | A generic system design blueprint, published as a web page |
-| [`technical-foundations/`](technical-foundations/) | A practice design for supplier invoices, from first draft to an interview-ready version, as editable Mermaid diagrams |
+| [`technical-foundations/`](technical-foundations/) | Coursework for Technical Foundations for Product Managers, one folder per module |
 
 ## System Design Blueprint
 
@@ -22,4 +22,7 @@ The page also traces a read path and a write path, gives a checklist of what to 
 
 ## Technical Foundations
 
-A worked example of designing one feature: adding line items to a supplier invoice, and accepting invoices sent directly by suppliers. It has three versions of the same system, each a Mermaid diagram that GitHub renders and you can edit anywhere. See the [folder README](technical-foundations/).
+Coursework for the Technical Foundations for Product Managers course, one folder per module:
+
+- [`application-architecture/`](technical-foundations/application-architecture/): a worked example of designing one feature, adding line items to a supplier invoice and accepting invoices sent directly by suppliers. It has three versions of the same system, each a Mermaid diagram that GitHub renders and you can edit anywhere.
+- [`apis/`](technical-foundations/apis/): a local copy of the course's API server, for running the APIs exercises in Postman.
